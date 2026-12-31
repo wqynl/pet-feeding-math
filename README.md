@@ -3,7 +3,7 @@
 WSAVA-based feeding math for dogs and cats, plus crate sizing. Pure functions, zero dependencies.
 
 ```bash
-npm install pet-feeding-math
+npm install github:wqynl/pet-feeding-math
 ```
 
 ```ts
@@ -26,10 +26,10 @@ This package is the engine behind [pawration.com](https://pawration.com) — 68 
 ## Install
 
 ```bash
-npm install pet-feeding-math
+npm install github:wqynl/pet-feeding-math
 ```
 
-No dependencies. Ships TypeScript source; run it through your bundler or Node's `--experimental-strip-types`.
+Installed straight from GitHub — this package is not published to npm. No dependencies. Ships TypeScript source; run it through your bundler or Node's `--experimental-strip-types`.
 
 ## API
 
