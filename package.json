@@ -1,0 +1,32 @@
+{
+  "name": "pet-feeding-math",
+  "version": "1.0.0",
+  "description": "WSAVA-based feeding math for dogs and cats — RER/MER, life-stage factors, growth-stage derivation, portion conversion, and crate sizing. Pure functions, zero dependencies.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types test/verify.ts"
+  },
+  "keywords": [
+    "dog",
+    "cat",
+    "feeding",
+    "calorie",
+    "wsava",
+    "rer",
+    "mer",
+    "pet-care",
+    "veterinary",
+    "crate-size"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wqynl/pet-feeding-math"
+  },
+  "homepage": "https://pawration.com",
+  "bugs": "https://github.com/wqynl/pet-feeding-math/issues"
+}
